@@ -5,11 +5,12 @@ layout: minimal
 <section class="section section--gray">
   <div class="container--narrow">
     <h1 class="page-title" style="margin-bottom: 3rem; text-align: center;">Curriculum Vitae</h1>
+    <p class="text-center"><a class="btn btn-primary" href="{{ '/assets/cv/cv.pdf' | relative_url }}" download>Download CV (PDF)</a></p>
 
     <!-- Research Positions -->
     {% if page.positions %}
     <div class="cv-section reveal-stagger">
-      <h2 class="cv-section-title">Professional Experiences</h2>
+      <h2 class="cv-section-title">Professional Experience</h2>
 
       {% for pos in page.positions %}
       <div class="cv-item reveal">
@@ -55,6 +56,20 @@ layout: minimal
     {% endif %}
 
 
+    {% if page.awards %}
+    <div class="cv-section reveal-stagger">
+      <h2 class="cv-section-title">Awards</h2>
+      {% for award in page.awards %}
+      <div class="cv-item reveal">
+        <div class="cv-header">
+          <h3 class="cv-title">{{ award.title }}</h3>
+          <span class="cv-date">{{ award.date }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
     <!-- Invited Talks -->
     {% if page.talks %}
     <div class="cv-section reveal-stagger">
@@ -72,7 +87,7 @@ layout: minimal
     </div>
     {% endif %}
 
-    <!-- Invited Talks -->
+    <!-- Organized events -->
     {% if page.events %}
     <div class="cv-section reveal-stagger">
       <h2 class="cv-section-title">Organized Events</h2>
@@ -80,7 +95,7 @@ layout: minimal
       {% for event in page.events %}
       <div class="cv-item reveal">
         <div class="cv-header">
-          <h3 class="cv-title">{{ event.title }}</h3>
+          <h3 class="cv-title">{% if event.url %}<a href="{{ event.url }}">{{ event.title }}</a>{% else %}{{ event.title }}{% endif %}</h3>
         </div>
         <div class="cv-subtitle">{{ event.event }}</div>
       </div>
@@ -88,22 +103,23 @@ layout: minimal
     </div>
     {% endif %}
 
-    <!-- Student Supervision -->
-    {% if page.students %}
+    {% if page.phd_projects or page.masters_students %}
     <div class="cv-section reveal-stagger">
-      <h2 class="cv-section-title">Supervised Students</h2>
-
-      {% for student in page.students %}
+      <h2 class="cv-section-title">Student Supervision</h2>
+      {% if page.phd_projects %}
+      <h3>PhD projects</h3>
+      {% for student in page.phd_projects %}
       <div class="cv-item reveal">
         <div class="cv-header">
-          <h3 class="cv-title">{{ student.name }}</h3>
-          <span class="cv-date">{{ student.date }}</span>
+          <h4 class="cv-title">{{ student.name }}</h4>
+          {% if student.date %}<span class="cv-date">{{ student.date }}</span>{% endif %}
         </div>
-        <div class="cv-details">
-          Project: {{ student.project }}
-        </div>
+        <div class="cv-subtitle">{{ student.institution }}</div>
+        <div class="cv-details">{{ student.project }}</div>
       </div>
       {% endfor %}
+      {% endif %}
+      {% if page.masters_students %}<p>Supervised {{ page.masters_students }} master’s students.</p>{% endif %}
     </div>
     {% endif %}
 

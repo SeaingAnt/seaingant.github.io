@@ -1,4 +1,108 @@
 publications:
+  - id: "marino2027ndp"
+    title: "Passive-Safe Aerial Cooperative Cable Transportation via Contraction Actor-Critic Learning"
+    authors: ["Antonio Marino", "Amanda Prorok"]
+    venue: "Under review at IEEE Transactions on Robotics"
+    venue_type: "manuscript"
+    tags: ["drones", "multi-agent", "reinforcement-learning"]
+    links:
+      bibtex: |
+        @unpublished{marino2027ndp,
+          title={Passive-Safe Aerial Cooperative Cable Transportation via Contraction Actor-Critic Learning},
+          author={Marino, Antonio and Prorok, Amanda},
+          note={Under review at IEEE Transactions on Robotics}
+        }
+
+  - id: "fusco2027incremental"
+    title: "Incremental Input-to-State Stability of Transformers for Robot Prediction and Reference Generation"
+    authors: ["Alessia Fusco", "Antonio Marino", "Valerio Modugno", "Marco Cognetti"]
+    venue: "Under review at IEEE Transactions on Robot Learning"
+    venue_type: "manuscript"
+    tags: ["robotics", "optimization"]
+    links:
+      bibtex: |
+        @unpublished{fusco2027incremental,
+          title={Incremental Input-to-State Stability of Transformers for Robot Prediction and Reference Generation},
+          author={Fusco, Alessia and Marino, Antonio and Modugno, Valerio and Cognetti, Marco},
+          note={Under review at IEEE Transactions on Robot Learning}
+        }
+
+  - id: "silvestrelli2027reducing"
+    title: "Reducing Prediction Uncertainty via Epistemic Penalization in Learning-Based Controllers"
+    authors: ["Giulia Silvestrelli", "Alessia Fusco", "Antonio Marino", "Valerio Modugno", "Marco Cognetti"]
+    venue: "Under review at IEEE Robotics and Automation Letters"
+    venue_type: "manuscript"
+    tags: ["robotics", "optimization"]
+    links:
+      bibtex: |
+        @unpublished{silvestrelli2027reducing,
+          title={Reducing Prediction Uncertainty via Epistemic Penalization in Learning-Based Controllers},
+          author={Silvestrelli, Giulia and Fusco, Alessia and Marino, Antonio and Modugno, Valerio and Cognetti, Marco},
+          note={Under review at IEEE Robotics and Automation Letters}
+        }
+
+  - id: "belvedere2027closed"
+    title: "Closed-Loop Parametric Sensitivity Regularisation for Intrinsically Robust Control Policy Learning"
+    authors: ["Tommaso Belvedere", "Antonio Marino", "Amanda Prorok", "Paolo Robuffo Giordano"]
+    venue: "Under review at IEEE Transactions on Robot Learning"
+    venue_type: "manuscript"
+    tags: ["robotics", "optimization"]
+    author_note: "Tommaso Belvedere and Antonio Marino contributed equally."
+    links:
+      bibtex: |
+        @unpublished{belvedere2027closed,
+          title={Closed-Loop Parametric Sensitivity Regularisation for Intrinsically Robust Control Policy Learning},
+          author={Belvedere, Tommaso and Marino, Antonio and Prorok, Amanda and Robuffo Giordano, Paolo},
+          note={Under review at IEEE Transactions on Robot Learning. Tommaso Belvedere and Antonio Marino contributed equally}
+        }
+
+  - id: "magnino2026metareasoning"
+    title: "Metareasoning for Robot Teams: Adaptive Computation Budgets Regulate Coordination"
+    authors: ["Lorenzo Magnino", "Antonio Marino", "Amanda Prorok"]
+    venue: "Under review at Learning for Dynamics & Control (L4DC 2027)"
+    venue_type: "manuscript"
+    tags: ["multi-agent", "robotics"]
+    links:
+      bibtex: |
+        @unpublished{magnino2026metareasoning,
+          title={Metareasoning for Robot Teams: Adaptive Computation Budgets Regulate Coordination},
+          author={Magnino, Lorenzo and Marino, Antonio and Prorok, Amanda},
+          note={Under review at Learning for Dynamics \& Control (L4DC 2027)}
+        }
+
+  - id: "Zamprogno2026dynamic"
+    title: "Dynamic Spatial Clustering for Heterogeneous Robot Teams under Run-Time Task Assignment"
+    authors: ["Thomas Zamprogno", "Antonio Marino", "Esteban Restrepo"]
+    venue: "Under review at the IEEE International Conference on Robotics and Automation (ICRA 2027)"
+    venue_type: "manuscript"
+    tags: ["multi-agent", "distributed-control"]
+    links:
+      bibtex: |
+        @unpublished{Zamprogno2026dynamic,
+          title={Dynamic Spatial Clustering for Heterogeneous Robot Teams under Run-Time Task Assignment},
+          author={Zamprogno, Thomas and Marino, Antonio and Restrepo, Esteban},
+          note={Under review at the IEEE International Conference on Robotics and Automation (ICRA 2027)}
+        }
+
+  - id: "lin2025geil"
+    title: "GEIL: Graph-enhanced electrical impedance localization on small-scale objects"
+    authors: ["Yu-Hsiang Lin", "Yuxin Jin", "Vincenzo Maria Vitale", "Antonio Marino", "Paolo Robuffo Giordano", "Marilena Vendittelli", "Claudio Pacchierotti", "Sarthak Misra"]
+    venue: "Advanced Intelligent Discovery, in press"
+    year: 2026
+    venue_type: "journal"
+    tags: ["graph-neural-networks", "robotics"]
+    links:
+      paper: "https://hal.science/hal-05893734/document"
+      bibtex: |
+        @article{lin2025geil,
+          title={GEIL: Graph-enhanced electrical impedance localization on small-scale objects},
+          author={Lin, Yu-Hsiang and Jin, Yuxin and Vitale, Vincenzo Maria and Marino, Antonio and Robuffo Giordano, Paolo and Vendittelli, Marilena and Pacchierotti, Claudio and Misra, Sarthak},
+          journal={Advanced Intelligent Discovery},
+          year={2026},
+          note={In press},
+          url={https://hal.science/hal-05893734/document}
+        }
+
   - id: "Andreu2026Leave"
     title: "Leave It Better Than Found: Value-Guided Cooperation in Sequential Tasks"
     authors: ["Mario Gomez Andreu", "Michael Amir", "Antonio Marino", "Tianxu An", "Marco Hutter", "Amanda Prorok"]
@@ -10,11 +114,19 @@ publications:
     links: 
       paper: https://openreview.net/pdf?id=N77om40jWL
       website: https://proroklab.github.io/PAVE/website/
+      bibtex: |
+        @inproceedings{gomez2026leave,
+          title={Leave It Better Than Found: Value-Guided Cooperation in Sequential Tasks},
+          author={Gomez Andreu, Mario and Amir, Michael and Marino, Antonio and An, Tianxu and Hutter, Marco and Prorok, Amanda},
+          booktitle={10th Conference on Robot Learning (CoRL)},
+          year={2026},
+          url={https://arxiv.org/pdf/2611.08075}
+        }
     featured: true
 
   - id: "gao2026risk"
-    title: "Risk-Aware Co-Optimization for Multi-Robot Control under Execution Uncertainty"
-    authors: ["Zhan Gao","Antonio Marino","Amanda Prorok"]
+    title: "Risk-Aware Co-Optimization for Multi-Robot Control Under Execution Uncertainty"
+    authors: ["Zhan Gao", "Antonio Marino", "Amanda Prorok"]
     venue: "IEEE Robotics and Automation Letters"
     year: 2026
     venue_type: "journal"
@@ -24,21 +136,21 @@ publications:
       paper: https://ieeexplore.ieee.org/abstract/document/11753914
       bibtex: |
         @article{gao2026risk,
+          title={Risk-Aware Co-Optimization for Multi-Robot Control Under Execution Uncertainty},
           author={Gao, Zhan and Marino, Antonio and Prorok, Amanda},
-          journal={IEEE Robotics and Automation Letters}, 
-          title={Risk-Aware Co-Optimization for Multi-Robot Control Under Execution Uncertainty}, 
+          journal={IEEE Robotics and Automation Letters},
           year={2026},
-          volume={},
-          number={},
-          pages={1-8},
-          keywords={Optimization;Robots;Uncertainty;Modeling;Design methodology;Training;Learning (artificial intelligence);Quadrotors;Trajectory;Layout;Multi-robot systems;constrained motion planning;deep learning methods},
-          doi={10.1109/LRA.2026.3747574}}
+          volume={11},
+          number={12},
+          doi={10.1109/LRA.2026.3747574},
+          pages={14500--14507}
+        }
     featured: true
 
   - id: "heedo2026weakly"
     title: "Weakly Supervised Discovery of Motion Styles for Compositional Robot Control"
     authors: ["Heedo Peter Woo", "Antonio Marino", "Eduardo Sebastián", "Amanda Prorok"]
-    venue: "IEEE International Conference on Robotics and Automation (ICRA)"
+    venue: "Under review at the IEEE International Conference on Robotics and Automation (ICRA 2027)"
     year: 2026
     venue_type: "preprint"
     abstract: "When a robot possesses more degrees of freedom than a task requires, multiple trajectories can achieve the same objective using distinct motion styles. Compositional robot control aims to preserve a selected style while simultaneously executing an independent task command, effectively balancing these potentially competing objectives. In this paper, we present CODES, a framework for compositional robot control that discovers a coherent style repertoire from diverse recordings and composes it with independent commands. First, motion retargeting maps the recordings to motions executable by the target robot; next, weakly supervised consensus encoding and density-based clustering identify styles within and across recordings without a prescribed count; finally, reinforcement learning trains a policy to compose the discovered styles with independent commands. We evaluate CODES on a Unitree Go2 quadruped across two simulators and physical hardware. Compared to baselines, CODES significantly improves kinematic coherence. Furthermore, our controller successfully tracks velocity commands that generalize beyond the support of the recorded data, exhibiting robust and distinguishable style characteristics during both cross-simulator and real-world hardware deployments." 
@@ -46,12 +158,20 @@ publications:
     links:
       paper: https://arxiv.org/abs/2610.24008
       website: https://www.proroklab.org/compositional-motion-styles/
+      bibtex: |
+        @unpublished{woo2026weakly,
+          title={Weakly Supervised Discovery of Motion Styles for Compositional Robot Control},
+          author={Woo, Heedo Peter and Marino, Antonio and Sebastián, Eduardo and Prorok, Amanda},
+          year={2026},
+          note={Under review at the IEEE International Conference on Robotics and Automation (ICRA 2027)},
+          url={https://arxiv.org/abs/2610.24008}
+        }
     featured: true
 
   - id: "magnino2026learning"
     title: "Learning Robot Metareasoning: Adaptive Computation Budgets for Real-Time Control"
     authors: ["Lorenzo Magnino", "Antonio Marino", "Michael Amir", "Daigo Shishika", "Amanda Prorok"]
-    venue: "IEEE International Conference on Robotics and Automation (ICRA)"
+    venue: "Under review at the IEEE International Conference on Robotics and Automation (ICRA 2027)"
     year: 2026
     venue_type: "preprint"
     abstract: "Planning while moving faces an historical trade-off between deliberation and reactivity. A planner running concurrently with execution needs time to compute, so the robot must commit to an open-loop action chunk for that duration: a longer commitment buys a better plan at the cost of feedback frequency. Existing controllers fix this action commitment, and consequently the computation budget, before deployment. However, the optimal computation time is highly state-dependent (due to factors such as unmodeled dynamics, safety constraints, and marginal optimisation gains), i.e. dynamic, therefore offline static tuning risks leaving systems blind during critical maneuvers or unable to find global effective solutions. We cast the identification of the optimal computation budget as a semi-Markov decision process (SMDP) in which a single decision defines both the robot action commitments and the time allocated to the solver. To solve this, we train a reinforcement-learning policy conditioned on the current state, the executing plan, and inexpensive planner statistics. Across ground-robot navigation, agile quadrotor flight, and contact-rich manipulation, the learned policy changes its budget with the demands of the scenario, discovering efficient reasoning patterns that outperform fixed-budget baselines." 
@@ -59,12 +179,20 @@ publications:
     links:
       paper: https://arxiv.org/abs/2610.23662
       website: https://lorenzomagnino.github.io/learning-robot-metareasoning-review/
+      bibtex: |
+        @unpublished{magnino2026learning,
+          title={Learning Robot Metareasoning: Adaptive Computation Budgets for Real-Time Control},
+          author={Magnino, Lorenzo and Marino, Antonio and Amir, Michael and Shishika, Daigo and Prorok, Amanda},
+          year={2026},
+          note={Under review at the IEEE International Conference on Robotics and Automation (ICRA 2027)},
+          url={https://arxiv.org/pdf/2610.23662}
+        }
     featured: true
 
   - id: "marino2026stable"
-    title: "Stable Transformer-Actor-Critic Model Predictive Control : A Contraction Analysis Approach"
+    title: "Stable Transformer-Actor-Critic Model Predictive Control: A Contraction Analysis Approach"
     authors: ["Antonio Marino", "Valerio Modugno", "Marco Cognetti"]
-    venue: "IEEE Control Systems Letters"
+    venue: "Under review at Learning for Dynamics & Control (L4DC 2027)"
     year: 2026
     venue_type: "preprint"
     abstract: "Actor-Critic Model Predictive Control (MPC) effectively addresses complex, non-convex control problems, but guaranteeing the closed-loop stability of sequence-based learning models within these pipelines remains challenging. This paper introduces a novel Transformer-Actor-Critic MPC architecture with formal robustness guarantees. First, we prove that Transformer networks can satisfy global incremental Input-to-State Stability. We then leverage Riemannian contraction theory to analyze the interconnected dynamics between the physical plant and the predictive neural network. Finally, we integrate these theoretical bounds as a training regularizer to yield a certifiably robust policy. The framework is validated on a nonlinear 3D drone model executing target-reaching and obstacle-avoidance maneuvers." 
@@ -72,6 +200,14 @@ publications:
     links:
       paper: https://arxiv.org/abs/2606.20197
       website: https://seaingant.github.io/stac-mpc/
+      bibtex: |
+        @unpublished{marino2026stable,
+          title={Stable Transformer-Actor-Critic Model Predictive Control: A Contraction Analysis Approach},
+          author={Marino, Antonio and Modugno, Valerio and Cognetti, Marco},
+          year={2026},
+          note={Under review at Learning for Dynamics \& Control (L4DC 2027)},
+          url={https://arxiv.org/pdf/2606.20197}
+        }
     featured: true
 
   - id: "marino2026sample"
@@ -84,20 +220,20 @@ publications:
     tags: ["robotics", "multi-agent", "reinforcement-learning"]
     links:
       website: "https://seaingant.github.io/cimorl-website/"
-      paper: "https://ieeexplore.ieee.org/abstract/document/11655547?casa_token=pHft_LOHmA0AAAAA:rZup71AdLMBhj9zGivvq0ZX4WrVrSr__gMjvcwOGlEV6MIW7j8WzKBaGYefEkInf-KKMb0Qj"
+      paper: "https://doi.org/10.1109/TRO.2026.3723950"
       video: "https://www.youtube.com/watch?v=ztH15NJj1p4&t=2s"
       bibtex: |
-        @article{marino2026sample,
-          author={Marino, Antonio and Restrepo, Esteban and Chung, Soon-Jo and Giordano, Paolo Robuffo and Pacchierotti, Claudio},
-          journal={IEEE Transactions on Robotics}, 
-          title={Sampling-Based Coordination-Informed Multiobjective Multirobot Reinforcement Learning}, 
+        @article{marino2025sampling,
+          title={Sampling-Based Coordination-Informed Multi-Objective Multi-Robot Reinforcement Learning},
+          author={Marino, Antonio and Restrepo, Esteban and Chung, Soon-Jo and Robuffo Giordano, Paolo and Pacchierotti, Claudio},
+          journal={IEEE Transactions on Robotics},
           year={2026},
           volume={42},
-          number={},
-          pages={3570-3589},
-          keywords={Training;Dynamics;Trajectory;Modeling;Optimization;Vectors;Synchronization;Reinforcement learning;Learning (artificial intelligence);Matrices;Distributed control;graph neural network;multiobjective optimization;reinforcement learning},
-          doi={10.1109/TRO.2026.3723950}}
-    featured: true 
+          doi={10.1109/TRO.2026.3723950},
+          pages={3570--3589},
+          url={https://arxiv.org/abs/2606.30893}
+        }
+    featured: true
 
   - id: "marino2025thesis"
     title: "Learning to Communicate and Coordinate: Distributed Learning-based Control for Multi-Robot Systems"
@@ -130,14 +266,15 @@ publications:
       paper: "https://ieeexplore.ieee.org/document/10458338"
       bibtex: |
         @article{marino2024input,
-            title={\href{https://ieeexplore.ieee.org/document/10458338}{Input State Stability of Gated Graph Neural Networks}},
-            author={Marino, Antonio and Pacchierotti, Claudio and Robuffo Giordano, Paolo},
-            journal={IEEE Transactions on Control of Network Systems},
-            year={2024},
-            volume={11},
-            number={4},
-            pages={2052-2063},
-          }
+          title={Input State Stability of Gated Graph Neural Networks},
+          author={Marino, Antonio and Pacchierotti, Claudio and Robuffo Giordano, Paolo},
+          journal={IEEE Transactions on Control of Network Systems},
+          year={2024},
+          volume={11},
+          number={4},
+          pages={2052--2063},
+          url={https://ieeexplore.ieee.org/document/10458338}
+        }
     featured: true
 
   - id: "marinomulti"
@@ -153,20 +290,20 @@ publications:
       video: "https://www.youtube.com/watch?v=LSk8gjyuSKA&ab_channel=Rainbow_Inria_Irisa"
       bibtex: |
         @article{marinomulti,
+          title={Multi-UAVs End-to-End Distributed Trajectory Generation Over Point Cloud Data},
           author={Marino, Antonio and Pacchierotti, Claudio and Robuffo Giordano, Paolo},
-          journal={IEEE Robotics and Automation Letters}, 
-          title={\href{https://ieeexplore.ieee.org/document/10592306}{Multi-UAVs End-to-End Distributed Trajectory Generation Over Point Cloud Data}}, 
+          journal={IEEE Robotics and Automation Letters},
           year={2024},
           volume={9},
           number={9},
-        note ={\textbf{\href{https://www.youtube.com/watch?v=LSk8gjyuSKA&ab_channel=Rainbow_Inria_Irisa}{video}}},
-          pages={7629-7636}, keywords={Trajectory;Drones;Safety;Planning;Sensors;Optimization;Heuristic algorithms;Distributed control;graph neural network;trajectory generation},
+          pages={7629--7636},
+          url={https://ieeexplore.ieee.org/document/10592306}
         }
     featured: true
 
   - id: "marinocluster"
     title: "Decentralized Reinforcement Learning for Multi-Agent Multi-Resource Allocation via Dynamic Cluster Agreements"
-    authors: ["Antonio Marino","Esteban Restrepo", "Claudio Pacchierotti", "Paolo Robuffo Giordano"]
+    authors: ["Antonio Marino", "Esteban Restrepo", "Claudio Pacchierotti", "Paolo Robuffo Giordano"]
     venue: "IEEE Robotics and Automation Letters"
     year: 2025
     venue_type: "journal"
@@ -177,21 +314,21 @@ publications:
       video: "https://www.youtube.com/watch?v=lc-TGA1kMiE"
       bibtex: |
         @article{marinocluster,
-          author={Marino, Antonio and Restrepo, Esteban and Pacchierotti, Claudio and Giordano, Paolo Robuffo},
-          journal={IEEE Robotics and Automation Letters}, 
-          title={\href{https://hal.science/hal-04972227}{Decentralized Reinforcement Learning for Multi-Agent Multi-Resource Allocation via Dynamic Cluster Agreements}}, 
+          title={Decentralized Reinforcement Learning for Multi-Agent Multi-Resource Allocation via Dynamic Cluster Agreements},
+          author={Marino, Antonio and Restrepo, Esteban and Pacchierotti, Claudio and Robuffo Giordano, Paolo},
+          journal={IEEE Robotics and Automation Letters},
           year={2025},
           volume={10},
           number={8},
-          pages={\\ pp. 8123-8130},
-          keywords={Resource management;Training;Dynamic scheduling;Reinforcement learning;Scalability;Robot kinematics;Optimization;Decision making;Data mining;Artificial intelligence;Distributed Control;Graph Neural Network;Resource Assignment},
-          note ={\textbf{\href{https://www.youtube.com/watch?v=lc-TGA1kMiE}{video}}},
+          pages={8123--8130},
+          note={Presented at ICRA 2026},
+          url={https://hal.science/hal-04972227}
         }
     featured: true
-  
+
   - id: "paganiActive"
     title: "Distributed Multi-Robot Active-Sensing of a Diffusive Source"
-    authors: ["Francesca Pagano", "Nicola De Carli", "Esteban Restrepo", "Antonio Marino", "Claudio Pacchierotti", "Paolo Robuffo Giordano"]
+    authors: ["Francesca Pagano", "Nicola De Carli", "Esteban Restrepo", "Antonio Marino", "Paolo Robuffo Giordano"]
     venue: "IEEE Robotics and Automation Letters"
     year: 2025
     venue_type: "journal"
@@ -202,18 +339,18 @@ publications:
       video: "https://youtu.be/6zDVlYBqFcE"
       bibtex: |
         @article{paganiActive,
-          author={Pagano, Francesca and De Carli, Nicola and Restrepo, Esteban and Marino, Antonio and Giordano, Paolo Robuffo},
-          journal={IEEE Robotics and Automation Letters}, 
-          title={Distributed Multi-Robot Active-Sensing of a Diffusive Source}, 
+          title={Distributed Multi-Robot Active-Sensing of a Diffusive Source},
+          author={Pagano, Francesca and De Carli, Nicola and Restrepo, Esteban and Marino, Antonio and Robuffo Giordano, Paolo},
+          journal={IEEE Robotics and Automation Letters},
           year={2025},
           volume={10},
           number={10},
-          pages={10807-10814},
-          keywords={Robots;Robot sensing systems;Estimation;Sensors;Mathematical models;Measurement;Information filters;Observability;Covariance matrices;Convergence;Multi-robot systems;distributed robot systems;active-sensing;gramian},
           doi={10.1109/LRA.2025.3606376},
-          note ={\textbf{\href{https://youtu.be/6zDVlYBqFcE}{video}}},}
+          pages={10807--10814},
+          note={Presented at ICRA 2026}
+        }
     featured: true
-  
+
   - id: "marino2024average"
     title: "A Gated Graph Neural Network Approach to Fast-Convergent Dynamic Average Estimation"
     authors: ["Antonio Marino", "Claudio Pacchierotti", "Paolo Robuffo Giordano"]
@@ -226,25 +363,19 @@ publications:
       paper: "https://dl.acm.org/doi/abs/10.1145/3725857"
       bibtex: |
         @article{marino2024average,
-          title={\href{https://dl.acm.org/doi/abs/10.1145/3725857}{A Gated Graph Neural Network Approach to Fast-Convergent Dynamic Average Estimation}},
+          title={A Gated Graph Neural Network Approach to Fast-Convergent Dynamic Average Estimation},
           author={Marino, Antonio and Pacchierotti, Claudio and Robuffo Giordano, Paolo},
-          journal = {ACM Trans. Intell. Syst. Technol.},
-          month = may,
-          articleno = {68},
-          numpages = {18},
-          year = {2025},
-          publisher = {Association for Computing Machinery},
-          address = {New York, NY, USA},
+          journal={ACM Trans. Intell. Syst. Technol.},
           year={2025},
-          volume = {16},
-          number = {3},
-          issn = {2157-6904},
+          volume={16},
+          number={3},
+          url={https://dl.acm.org/doi/abs/10.1145/3725857}
         }
     featured: true
 
   - id: "bongiovanni2022gestural"
     title: "Gestural and touchscreen interaction for human-robot collaboration: A comparative study"
-    authors: ["Antonio Marino", "Antonino Bongiovanni", "Alessio De Luca", "Luna Gava", "Lucrezia Grassi", "Marta Lagomarsino", "Marco Lapolla", "Patrick Roncagliolo", "Simone Macciò", "Alessandro Carfì", "Fulvio Mastrogiovanni"]
+    authors: ["Antonino Bongiovanni", "Alessio De Luca", "Luna Gava", "Lucrezia Grassi", "Marta Lagomarsino", "Marco Lapolla", "Antonio Marino", "Patrick Roncagliolo", "Simone Macciò", "Alessandro Carfì", "Fulvio Mastrogiovanni"]
     venue: "IAS 2022"
     year: 2022
     venue_type: "conference"
@@ -254,12 +385,12 @@ publications:
       paper: "https://link.springer.com/chapter/10.1007/978-3-031-22216-0_9"
       bibtex: |
         @inproceedings{bongiovanni2022gestural,
-        title={\href{https://link.springer.com/chapter/10.1007/978-3-031-22216-0_9}{Gestural and touchscreen interaction for human-robot collaboration: A comparative study}},
-        author={ Marino, Antonio and Bongiovanni, Antonino and De Luca, Alessio and Gava, Luna and Grassi, Lucrezia and Lagomarsino, Marta and Lapolla, Marco and Roncagliolo, Patrick and Macci{\`o}, Simone and Carf{\`\i}, Alessandro and others},
-        booktitle={International Conference on Intelligent Autonomous Systems},
-        pages={122--138},
-        year={2022},
-        organization={Springer}
+          title={Gestural and touchscreen interaction for human-robot collaboration: A comparative study},
+          author={Bongiovanni, Antonino and De Luca, Alessio and Gava, Luna and Grassi, Lucrezia and Lagomarsino, Marta and Lapolla, Marco and Marino, Antonio and Roncagliolo, Patrick and Macciò, Simone and Carfì, Alessandro and Mastrogiovanni, Fulvio},
+          booktitle={International Conference on Intelligent Autonomous Systems},
+          year={2022},
+          pages={122--138},
+          url={https://link.springer.com/chapter/10.1007/978-3-031-22216-0_9}
         }
     featured: true
 
@@ -275,20 +406,18 @@ publications:
       paper: "https://ieeexplore.ieee.org/document/10886394"
       bibtex: |
         @inproceedings{marino2024liquid,
-        title={\href{https://arxiv.org/abs/2404.13982}{Liquid-Graph Time-Constant Network for Multi-Agent Systems Control}},
-        author={Marino, Antonio and Pacchierotti, Claudio and Robuffo Giordano, Paolo},
-        booktitle={2024 IEEE 63rd Conference on Decision and Control (CDC)}, 
-        year={2024},
-        volume={},
-        number={},
-        pages={793-800},
-        organization={IEEE}
+          title={Liquid-Graph Time-Constant Network for Multi-Agent Systems Control},
+          author={Marino, Antonio and Pacchierotti, Claudio and Robuffo Giordano, Paolo},
+          booktitle={2024 IEEE 63rd Conference on Decision and Control (CDC)},
+          year={2024},
+          pages={793--800},
+          url={https://arxiv.org/abs/2404.13982}
         }
     featured: true
 
   - id: "jin2024graph"
     title: "Graph Neural Network-Based Real-Time 3D Tracking for Micro-Agent Control"
-    authors: ["Yxuin Jin", "Franco Pinan Basualdo", "Antonio Marino", "Yongfeng Mei", "Paolo Robuffo Giordano", "Claudio Pacchierotti", "Sarthak Misra"]
+    authors: ["Yuxin Jin", "Franco Piñan Basualdo", "Antonio Marino", "Yongfeng Mei", "Paolo Robuffo Giordano", "Claudio Pacchierotti", "Sarthak Misra"]
     venue: "MARSS 2024"
     year: 2024
     venue_type: "conference"
@@ -298,15 +427,16 @@ publications:
       paper: "https://ieeexplore.ieee.org/document/10612750"
       bibtex: |
         @inproceedings{jin2024graph,
-          title={\href{https://inria.hal.science/hal-04587941/}{Graph Neural Network-Based Real-Time 3D Tracking for Micro-Agent Control}},
-          author={Jin, Yuxin and Basualdo, Franco Pi{\~n}an and Marino, Antonio and Mei, Yongfeng and Robuffo Giordano, Paolo and Pacchierotti, Claudio and Misra, Sarthak},
+          title={Graph Neural Network-Based Real-Time 3D Tracking for Micro-Agent Control},
+          author={Jin, Yuxin and Basualdo, Franco Piñan and Marino, Antonio and Mei, Yongfeng and Robuffo Giordano, Paolo and Pacchierotti, Claudio and Misra, Sarthak},
           booktitle={International Conference on Manipulation, Automation and Robotics at Small Scales (MARSS)},
-          year={2024}
+          year={2024},
+          url={https://inria.hal.science/hal-04587941/}
         }
     featured: true
 
   - id: "marino2021reinforcement"
-    title: "Reinforcement learning based control for a magnetic flexible endoscope"
+    title: "Reinforcement Learning Based Control for a Magnetic Flexible Endoscope"
     authors: ["Antonio Marino", "Bruno Scaglioni", "Pietro Valdastri"]
     venue: "Hamlyn Symposium on Medical Robotics,  2021"
     year: 2021
@@ -317,17 +447,16 @@ publications:
       paper: "https://hal.science/hal-04162017/document"
       bibtex: |
         @inproceedings{marino2021reinforcement,
-          title={Reinforcement learning based control for a magnetic flexible endoscope},
+          title={Reinforcement Learning Based Control for a Magnetic Flexible Endoscope},
           author={Marino, Antonio and Scaglioni, Bruno and Valdastri, Pietro},
-          booktitle={Proc. Hamlyn Symp. Med. Robot},
-          pages={1},
+          booktitle={Hamlyn Symposium on Medical Robotics},
           year={2021}
         }
     featured: true
-  
+
   - id: "marino2024workshop"
     title: "Workshop on Real-World Challenges in Multi-Robot Cooperation"
-    authors: ["Antonio Marino", "Bruno Scaglioni", "Pietro Valdastri"]
+    authors: ["Antonio Marino", "Esteban Restrepo", "Paolo Robuffo Giordano", "H. Jin Kim"]
     venue: "IROS 2024"
     year: 2024
     venue_type: "workshop"
@@ -335,7 +464,6 @@ publications:
     tags: ["robotics"]
     links:
       website: "https://sites.google.com/view/workshop-rwmra-iros2024/home"
-      bibtex: |
     featured: true
 
   - id: "marino2019pid"
@@ -350,11 +478,11 @@ publications:
       paper: "https://link.springer.com/chapter/10.1007/978-3-030-14799-0_41"
       bibtex: |
         @inproceedings{marino2019pid,
-          title={\href{https://link.springer.com/chapter/10.1007/978-3-030-14799-0_41}{PID tuning with neural networks}},
+          title={PID tuning with neural networks},
           author={Marino, Antonio and Neri, Filippo},
-          booktitle={Intelligent Information and Database Systems: 11th Asian Conference, ACIIDS 2019, Yogyakarta, Indonesia, April 8--11, 2019, Proceedings, Part I 11},
-          pages={476--487},
+          booktitle={Intelligent Information and Database Systems: 11th Asian Conference, ACIIDS 2019, Yogyakarta, Indonesia, April 8--11, 2019, Proceedings, Part I},
           year={2019},
-          organization={Springer}
+          pages={476--487},
+          url={https://link.springer.com/chapter/10.1007/978-3-030-14799-0_41}
         }
     featured: true

@@ -59,3 +59,6 @@ venue_types:
   preprint:
     color: "#95a5a6"
     icon: "📝"
+  manuscript:
+    color: "#95a5a6"
+    icon: "📝"

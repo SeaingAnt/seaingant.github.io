@@ -9,7 +9,7 @@ permalink: /publications.html
   <div class="container--narrow">
     <div class="section-header reveal">
       <h1 class="section-title">Publications</h1>
-      <p class="section-subtitle">Peer-reviewed journals, conferences, and workshops.</p>
+      <p class="section-subtitle">Journal articles, conference and workshop papers, preprints, and manuscripts under review.</p>
     </div>
 
     <!-- Tag Filter -->
@@ -22,20 +22,18 @@ permalink: /publications.html
     </div>
 
     <!-- Publications grouped by year -->
-    {% assign sorted_pubs = site.data.publications.publications | sort: 'year' | reverse %}
-    {% assign years = sorted_pubs | map: 'year' | uniq %}
-
-    {% for year in years %}
+    {% assign groups = site.data.publications.publications | group_by: 'year' | sort: 'name' | reverse %}
+    {% for group in groups %}
     <div class="pub-year-group reveal">
-      <h2 class="pub-year-heading">{{ year }}</h2>
+      <h2 class="pub-year-heading">{% if group.name == empty %}Manuscripts under review{% else %}{{ group.name }}{% endif %}</h2>
       <ul class="pub-list">
-        {% assign year_pubs = sorted_pubs | where: 'year', year %}
-        {% for pub in year_pubs %}
+        {% for pub in group.items %}
         <li class="pub-item" data-tags="{{ pub.tags | join: ',' }}">
-          <p class="pub-title" onclick="toggleAbstract('abs-{{ pub.id }}')">{{ pub.title }}</p>
+          <p class="pub-title"{% if pub.abstract %} onclick="toggleAbstract('abs-{{ pub.id }}')"{% endif %}>{{ pub.title }}</p>
           <p class="pub-authors">
             {% for author in pub.authors %}{% if author == "Antonio Marino" %}<span class="author-highlight">{{ author }}</span>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
           </p>
+          {% if pub.author_note %}<p class="pub-authors">{{ pub.author_note }}</p>{% endif %}
           <p class="pub-venue">
             {{ pub.venue }}
             <span class="venue-badge venue-badge--{{ pub.venue_type }}">{{ pub.venue_type }}</span>
@@ -56,9 +54,11 @@ permalink: /publications.html
           </div>
 
           <!-- Abstract (hidden by default) -->
+          {% if pub.abstract %}
           <div class="pub-abstract" id="abs-{{ pub.id }}">
             {{ pub.abstract }}
           </div>
+          {% endif %}
 
           <!-- BibTeX (hidden by default) -->
           {% if pub.links.bibtex %}

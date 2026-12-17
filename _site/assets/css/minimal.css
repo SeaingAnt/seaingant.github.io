@@ -565,10 +565,13 @@ a:hover {
   color: var(--text-heading);
   line-height: 1.3;
   margin-bottom: 0.2rem;
+}
+
+.pub-title[onclick] {
   cursor: pointer;
 }
 
-.pub-title:hover {
+.pub-title[onclick]:hover {
   color: var(--accent);
 }
 
@@ -1050,6 +1053,7 @@ a:hover {
   color: #eb5325;
 }
 
+.venue-badge--manuscript,
 .venue-badge--preprint {
   background: rgba(107, 114, 128, 0.1);
   color: #6b7280;

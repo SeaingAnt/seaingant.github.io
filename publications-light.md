@@ -35,7 +35,7 @@ header_name: "Antonio Marino"
               {% assign venue_config = site.data.config.venue_types[pub.venue_type] %}
               {{ venue_config.icon }} {{ pub.venue }}
             </span>
-            <span class="year">{{ pub.year }}</span>
+            {% if pub.year %}<span class="year">{{ pub.year }}</span>{% endif %}
             <span class="expand-icon">+</span>
           </div>
         </div>
@@ -49,7 +49,8 @@ header_name: "Antonio Marino"
         </div>
         <div class="publication-content" id="{{ pub.id }}" style="display: none;">
           <p><strong>Authors:</strong> {{ pub.authors | join: ', ' }}</p>
-          <p><strong>Abstract:</strong> {{ pub.abstract }}</p>
+          {% if pub.author_note %}<p>{{ pub.author_note }}</p>{% endif %}
+          {% if pub.abstract %}<p><strong>Abstract:</strong> {{ pub.abstract }}</p>{% endif %}
           
           {% if pub.links %}
           <div class="publication-links">
