@@ -57,6 +57,9 @@ talks:
   - title: "Multi-Agent Learning-based Control: Intelligent Coordination through Control-Theoretic Insights"
     date: "Jan 2026"
     event: "Acentauri and Chroma Inria team seminar"
+  - title: "Multi-Agent Learning-based Control: Intelligent Coordination through Control-Theoretic Insights"
+    date: "Nov 2026"
+    event: "Copernic team, GIPSA-lab, Grenoble, France"
 events:
   - title: "Who Coordinates Whom? Adaptive and Safe Coordination of Heterogeneous Multi-Robot Teams in Human-Centered Dynamic Environments"
     event: "IEEE International Conference on Robotics and Automation (ICRA 2027, planned)"
