@@ -31,7 +31,7 @@ permalink: /publications.html
         <li class="pub-item" data-tags="{{ pub.tags | join: ',' }}">
           <p class="pub-title"{% if pub.abstract %} onclick="toggleAbstract('abs-{{ pub.id }}')"{% endif %}>{{ pub.title }}</p>
           <p class="pub-authors">
-            {% for author in pub.authors %}{% if author == "Antonio Marino" %}<span class="author-highlight">{{ author }}</span>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+            {% include publication-authors.html pub=pub %}
           </p>
           {% if pub.author_note %}<p class="pub-authors">{{ pub.author_note }}</p>{% endif %}
           <p class="pub-venue">

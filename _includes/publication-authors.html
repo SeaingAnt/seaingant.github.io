@@ -1,0 +1,11 @@
+{%- for author in include.pub.authors -%}
+  {%- capture author_label -%}
+    {{- author | escape -}}{% if include.pub.equal_contributors contains author %}<sup>*</sup>{% endif %}
+  {%- endcapture -%}
+  {%- if author == "Antonio Marino" -%}
+    <strong class="author-highlight">{{ author_label }}</strong>
+  {%- else -%}
+    {{ author_label }}
+  {%- endif -%}
+  {%- unless forloop.last %}, {% endunless -%}
+{%- endfor -%}

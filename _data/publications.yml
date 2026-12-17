@@ -47,6 +47,7 @@ publications:
     venue: "Under review at IEEE Transactions on Robot Learning"
     venue_type: "manuscript"
     tags: ["robotics", "optimization"]
+    equal_contributors: ["Tommaso Belvedere", "Antonio Marino"]
     author_note: "Tommaso Belvedere and Antonio Marino contributed equally."
     links:
       bibtex: |

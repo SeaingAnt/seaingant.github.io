@@ -48,7 +48,7 @@ header_name: "Antonio Marino"
           {% endfor %}
         </div>
         <div class="publication-content" id="{{ pub.id }}" style="display: none;">
-          <p><strong>Authors:</strong> {{ pub.authors | join: ', ' }}</p>
+          <p><strong>Authors:</strong> {% include publication-authors.html pub=pub %}</p>
           {% if pub.author_note %}<p>{{ pub.author_note }}</p>{% endif %}
           {% if pub.abstract %}<p><strong>Abstract:</strong> {{ pub.abstract }}</p>{% endif %}
           
